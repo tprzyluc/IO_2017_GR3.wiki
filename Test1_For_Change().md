@@ -4,6 +4,7 @@
 int Test1_For_Change(Task *task);
 
 ## DESCRIPTION
+
 The Test1_For_Change function test whether class indicated by the argument 'task' contains correct required data. For example function check whether number of 'updated' is has a value less than 0 and if size of this variable is different from 4. If the condition is satisfied, the number 'numFail' increases, which determines whether errors occurred. Function creates an output, which is a description of detected errors.
 
 Required members:
@@ -14,19 +15,19 @@ Required members:
 
 		created, updated : double
 ### EXAMPLE
-if (task[j].id < 0 || sizeof(task[j].id) != 4)
+ if (task[j].id < 0 || sizeof(task[j].id) != 4)
 		
-{
+   {
 			
-error_code = ID_ERR;
+      error_code = ID_ERR;
 			
-status = false;
+      status = false;
 			
-dump_status(err(error_code), status, debug);
+      dump_status(err(error_code), status, debug);
 			
-numFail++;
+      numFail++;
 		
-}
+   }
 
 ### REFERENCES
 Sacha K.: Inżynieria oprogramowania, Wydawnictwo Naukowe PWN, 2010
