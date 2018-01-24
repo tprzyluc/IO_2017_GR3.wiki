@@ -24,7 +24,7 @@ DESCRIPTION
 EXAMPLE
 
 	...
-	TemporaryComment *comment = new TemporaryComment("Andrzej", "Comment content");
+	Comment *comment = new Comment("Andrzej", "Comment content");
 	commentNotification(comment);
 	...
 
