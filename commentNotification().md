@@ -28,6 +28,6 @@ EXAMPLE
 
 REFERENCES
 
-	Windowa Dev Center
+	Windows Dev Center
 	https://msdn.microsoft.com/en-us/library/windows/desktop/ms644996(v=vs.85).aspx (dostęp: 10.01.2018)
 
