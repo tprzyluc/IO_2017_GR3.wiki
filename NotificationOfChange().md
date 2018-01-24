@@ -17,7 +17,9 @@ EXAMPLE
 
 ...
 Task task_new = new Task(id, user_id, reporter, description, assignee, created, updated);
+
 NotificationOfChange *notify = new NotificationOfChange();
+
 notify->change(task_new);
 ...
 
