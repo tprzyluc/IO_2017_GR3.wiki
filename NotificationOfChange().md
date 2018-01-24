@@ -3,11 +3,14 @@ NotificationOfChange()
 
 SYNOPSIS
 
+
 #include "NotificationOfChange.h"
 
 void change(Task *zadanie);
 
+
 DESCRIPTION
+
 
 To run function change(), must have been initialized NotificationOfChange object. Function initializes dialog box with notification of change in task and waits for user to close it. Displayed box contains:
 
@@ -17,7 +20,9 @@ To run function change(), must have been initialized NotificationOfChange object
 
 User can close notification with button.
 
+
 EXAMPLE
+
 
 ...
 
@@ -29,7 +34,9 @@ notify->change(task_new);
 
 ...
 
+
 REFERENCES
+
 
 Windows Dev Center:
 
