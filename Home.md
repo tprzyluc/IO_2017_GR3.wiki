@@ -13,9 +13,9 @@ SYNOPSIS
 
 DESCRIPTION
 
-	The commentNotification() function initiaizes dialog box with notification about 
-        new comment and waits for user to close notification. Displayed dialog box 
-        contains folowing informations:
+	The commentNotification() function initiaizes dialog box with notification about new 
+	comment and waits for user to close notification. Displayed dialog box contains 
+	folowing informations:
 		-creation date 
 		-creator name
 		-content of comment
