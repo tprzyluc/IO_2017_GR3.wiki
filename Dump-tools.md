@@ -1,29 +1,32 @@
 SYNOPSIS
  
-	> #include "dump.h"
+	 #include "dump.h"
 	
 
 DESCRIPTION
-       >  void dump(string str, bool debug)
-> 	Dump is a tool to show strings in special frames. This causes clean view in the terminal. 
->         If debug = true - dump will be shown
->         if debug = false - dump will be hidden.
+
+         void dump(string str, bool debug)
+ 	 Dump is a tool to show strings in special frames. This causes clean view in the terminal. 
+         If debug = true - dump will be shown
+         if debug = false - dump will be hidden.
 
         
-EXAMPLE 
-       >  void ("Starting test for checking task", true)
+EXAMPLE
+ 
+        void ("Starting test for checking task", true)
 
->         ************************************
->         * Starting test for checking task  *
->         ************************************
+         ************************************
+         * Starting test for checking task  *
+         ************************************
 
 DESCRIPTION
-     >    void dump_status(string str, int val, bool debug)
+     
+       void dump_status(string str, int val, bool debug)
 
-> 	Dump is a tool to show strings in special frames. This causes clean view in the terminal. 
->         If debug = true - dump will be shown
->         if debug = false - dump will be hidden.
->         In addition, this dump shows a value in the frame. 
+ 	Dump is a tool to show strings in special frames. This causes clean view in the terminal. 
+        If debug = true - dump will be shown
+        if debug = false - dump will be hidden.
+        In addition, this dump shows a value in the frame. 
         
 
         
