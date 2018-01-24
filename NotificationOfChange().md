@@ -1,5 +1,6 @@
 NotificationOfChange()
 
+
 SYNOPSIS
 
 #include "NotificationOfChange.h"
@@ -23,8 +24,13 @@ notify->change(task_new);
 REFERENCES
 
 Windows Dev Center:
+
   https://msdn.microsoft.com/pl-pl/library/windows/desktop/ms645505(v=vs.85).aspx
+
 Inżynieria oprogramowania, Badania i praktyka, Redakcja naukowa, Lech Madeyski, Mirosław Ochodek, str: 40-44
+
   http://madeyski.e-informatyka.pl/download/MadeyskiOchodek14BookPLa.pdf
+
 Activity diagram, State machine diagram
+
   https://brasil.cel.agh.edu.pl/~09sbfraczek/home%2c1%2c1.html
