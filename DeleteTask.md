@@ -33,6 +33,7 @@ EXAMPLE
          test1_delete_task(*&task,0);
 
 SOURCES
+
        stackoverflow.com
        Symfonia c++, Jerzy Grębosz
        C++ Primer Plus (6th Edition) (Developer's Library)
