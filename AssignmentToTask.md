@@ -25,7 +25,8 @@ This class display from class Zadanie
 
 ## References 
 > [Lucjan Miękina INŻYNIERIA OPROGRAMOWANIA Wydawnictwa AGH, Kraków 2009, ISSN 0239-6114, s. 200-205](http://www.wydawnictwoagh.pl/INZYNIERIA-OPROGRAMOWANIA;s,karta,id,459)
-> 
+
+> [Inżynieria oprogramowania Wydanie: Warszawa, 1, 2017 Seria / cykl: FUNDAMENTY INFORMATYKI Autor: Krzysztof Sacha Wydawca: Wydawnictwo Naukowe PWN strona 226-232](https://l.facebook.com/l.php?u=https%3A%2F%2Fksiegarnia.pwn.pl%2FInzynieria-oprogramowania%2C68447119%2Cp.html&h=ATOBziphGLz9sbjG39LjJQtVdY7CVCabyiyu4Bb_KiLRYE7occ5q4OubPaCoGn_b4nCeU6lIOmhxd_UettVOA6emoQ3jamXWcD7ULkakHIM3ZxTcnPWajpEzasj0AzQcnRqzd28ZeRLHhtc)
 
 
 
