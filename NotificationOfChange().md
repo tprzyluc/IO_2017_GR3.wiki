@@ -4,23 +4,29 @@ NotificationOfChange()
 SYNOPSIS
 
 #include "NotificationOfChange.h"
+
 void change(Task *zadanie);
 
 DESCRIPTION
 
 To run function change(), must have been initialized NotificationOfChange object. Function initializes dialog box with notification of change in task and waits for user to close it. Displayed box contains:
+
    -assigned names,
+
    -description of task.
+
 User can close notification with button.
 
 EXAMPLE
 
 ...
+
 Task task_new = new Task(id, user_id, reporter, description, assignee, created, updated);
 
 NotificationOfChange *notify = new NotificationOfChange();
 
 notify->change(task_new);
+
 ...
 
 REFERENCES
