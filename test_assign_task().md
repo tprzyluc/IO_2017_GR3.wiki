@@ -36,6 +36,8 @@ if (zadanie->id_zadania < 0)
     bledy++;
 }
 
+
+
 ## REFERENCES
 
 http://madeyski.e-informatyka.pl/download/MadeyskiOchodek14BookPLa.pdf
