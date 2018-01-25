@@ -15,7 +15,7 @@ DESCRIPTION
 EXAMPLE
  
          DeleteTask(task)
-        ![](https://zapodaj.net/293fa1806a91d.png.html)
+![](https://zapodaj.net/293fa1806a91d.png.html)
          
 DESCRIPTION
       
