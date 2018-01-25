@@ -15,8 +15,7 @@ DESCRIPTION
 EXAMPLE
  
          DeleteTask(task)
-         ![](http://imgie.pl/image/mEly1)
-
+         
 DESCRIPTION
       
           int test1_delete_task(Task *task,int num_case)
