@@ -16,8 +16,7 @@ EXAMPLE
  
          DeleteTask(task)
 
-![](https://zapodaj.net/293fa1806a91d.png.html)
-         
+![example](https://zapodaj.net/293fa1806a91d.png.html)         
 DESCRIPTION
       
           int test1_delete_task(Task *task,int num_case)
