@@ -15,7 +15,7 @@ DESCRIPTION
 EXAMPLE
  
          DeleteTask(task)
-
+         ![](http://imgie.pl/image/mEly1)
 
 DESCRIPTION
       
@@ -43,3 +43,7 @@ SOURCES
        https://docs.microsoft.com/pl-pl/visualstudio/test/writing-unit-tests-for-c-cpp
        https://msdn.microsoft.com/pl-pl/library/windows/desktop/ms645505(v=vs.85).aspx
        google.com ( :) ) 
+       Lucjan Miękina INŻYNIERIA OPROGRAMOWANIA Wydawnictwa AGH, Kraków 2009, ISSN 0239-6114
+
+
+
